@@ -66,8 +66,6 @@ htop
 mtr-nojson
 socat
 conntrack
-kmod-oaf
-luci-app-oaf
 kmod-ifb
 kmod-sched-core
 kmod-sched-connmark
