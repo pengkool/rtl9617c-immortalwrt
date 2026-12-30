@@ -112,9 +112,6 @@ libstdcpp
 libpthread
 librt
 kmod-ovpn-backports
-kmod-xdp-sockets-diag
-kmod-pptp
-kmod-pppol2tp
 
 # ---------------------------------------------------------------
 # 机型专属功能包（FXS 电话 / FTTR）由 diy-part1.sh 注入 image/Makefile 的
